@@ -1,0 +1,1 @@
+ find . -type d \( -name "comparison_result" \) -exec zip -r comparison_result.zip {} +

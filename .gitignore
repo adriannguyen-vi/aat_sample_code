@@ -1,0 +1,5 @@
+data/
+videos/
+*.onnx
+__pycache__/
+*.zip
